@@ -1,0 +1,83 @@
+:root {
+  --single-line-body-base-font-family: "Inter", Helvetica;
+  --single-line-body-base-font-weight: 400;
+  --single-line-body-base-font-size: 16px;
+  --single-line-body-base-letter-spacing: 0px;
+  --single-line-body-base-line-height: 100%;
+  --single-line-body-base-font-style: normal;
+  --title-hero-font-family: "Inter", Helvetica;
+  --title-hero-font-weight: 700;
+  --title-hero-font-size: 72px;
+  --title-hero-letter-spacing: -2.16px;
+  --title-hero-line-height: 120.00000476837158%;
+  --title-hero-font-style: normal;
+  --subtitle-font-family: "Inter", Helvetica;
+  --subtitle-font-weight: 400;
+  --subtitle-font-size: 32px;
+  --subtitle-letter-spacing: 0px;
+  --subtitle-line-height: 120.00000476837158%;
+  --subtitle-font-style: normal;
+  --body-strong-font-family: "Inter", Helvetica;
+  --body-strong-font-weight: 600;
+  --body-strong-font-size: 16px;
+  --body-strong-letter-spacing: 0px;
+  --body-strong-line-height: 139.9999976158142%;
+  --body-strong-font-style: normal;
+  --color-text-brand-on-brand: var(--color-primitives-brand-100);
+  --color-text-default-secondary: var(--color-primitives-gray-500);
+  --color-text-default-default: var(--color-primitives-gray-900);
+  --color-background-default-default: var(--color-primitives-white-1000);
+  --color-border-default-default: var(--color-primitives-gray-300);
+  --color-background-brand-default: var(--color-primitives-brand-800);
+  --color-border-brand-default: var(--color-primitives-brand-800);
+  --colors-accents-mint: rgba(0, 200, 179, 1);
+  --size-space-600: 24px;
+  --size-radius-200: 8px;
+  --size-space-200: 8px;
+  --size-space-300: 12px;
+  --color-primitives-brand-100: rgba(245, 245, 245, 1);
+  --color-primitives-gray-500: rgba(117, 117, 117, 1);
+  --color-primitives-gray-900: rgba(30, 30, 30, 1);
+  --color-primitives-brand-900: rgba(30, 30, 30, 1);
+  --color-primitives-white-500: rgba(255, 255, 255, 0.7);
+  --color-primitives-white-1000: rgba(255, 255, 255, 1);
+  --color-primitives-gray-300: rgba(217, 217, 217, 1);
+  --color-primitives-brand-800: rgba(44, 44, 44, 1);
+  --color-primitives-gray-600: rgba(68, 68, 68, 1);
+}
+
+[data-color-mode="SDS-light"] {
+  --color-text-brand-on-brand: var(--color-primitives-brand-100);
+  --color-text-default-secondary: var(--color-primitives-gray-500);
+  --color-text-default-default: var(--color-primitives-gray-900);
+  --color-background-default-default: var(--color-primitives-white-1000);
+  --color-border-default-default: var(--color-primitives-gray-300);
+  --color-background-brand-default: var(--color-primitives-brand-800);
+  --color-border-brand-default: var(--color-primitives-brand-800);
+}
+
+[data-color-mode="SDS-dark"] {
+  --color-text-brand-on-brand: var(--color-primitives-brand-900);
+  --color-text-default-secondary: var(--color-primitives-white-500);
+  --color-text-default-default: var(--color-primitives-white-1000);
+  --color-background-default-default: var(--color-primitives-gray-900);
+  --color-border-default-default: var(--color-primitives-gray-600);
+  --color-background-brand-default: var(--color-primitives-brand-100);
+  --color-border-brand-default: var(--color-primitives-brand-100);
+}
+
+[data-colors-mode="light"] {
+  --colors-accents-mint: rgba(0, 200, 179, 1);
+}
+
+[data-colors-mode="dark"] {
+  --colors-accents-mint: rgba(0, 218, 195, 1);
+}
+
+[data-colors-mode="IC-light"] {
+  --colors-accents-mint: rgba(0, 133, 117, 1);
+}
+
+[data-colors-mode="IC-dark"] {
+  --colors-accents-mint: rgba(84, 223, 203, 1);
+}
